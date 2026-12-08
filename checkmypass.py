@@ -11,7 +11,8 @@ def check_response(r: text, s: str) -> str:
             break
     return answer
 
-pw = 'passw_______ord123'
+# hardcoded password
+pw = 'passw_____ord123'
 sha1_hash = hashlib.sha1(pw.encode('utf-8')).hexdigest().upper()
 print(sha1_hash)
 
